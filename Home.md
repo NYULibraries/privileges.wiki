@@ -1,1 +1,1 @@
-Welcome to the privileges wiki!
+Welcome to the NYU Libraries Privileges Guide wiki!
