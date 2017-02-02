@@ -7,10 +7,16 @@ The application implements Solr and Sunspot for indexing and memcached with Dall
 In the `development` and `test` environments you can use the Solr bundled with Sunspot by running:
 
 ```
-~$ bundle exec sunspot-solr start -p 8982
+~$ bundle exec sunspot-solr start -p 8984
 ```
 
-Where `-p 8982` indicates the local port on which you want to run it. You should change this port based on your local setup and to match any existing VCR cassettes on rerun.
+Or to let us manage the environment, use foreman to start it up:
+
+```
+~$ bundle exec foreman start
+```
+
+Where `-p 8984` indicates the local port on which you want to run it. You should change this port based on your local setup and to match any existing VCR cassettes on rerun.
 
 You can then reindex from your database environment into this solr environment by running the following from your command line:
 
