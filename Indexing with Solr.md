@@ -1,10 +1,10 @@
 ## Loading the data from Aleph and indexing in Websolr
-The NYU permission matrix is stored and managed in the Exlibris inventory system Aleph. The privileges guide harvests the data from Aleph into ActiveRecord and then allows for additional permission entries to be added directly to the application without any repercussions in Aleph.
+The NYU permission matrix is stored and managed in the Exlibris inventory system Aleph. The Privileges application harvests the data from Aleph into ActiveRecord and then allows for additional permission entries to be added directly to the application without any repercussions in Aleph.
 
 The Aleph tables with the permissions currently have to be mounted on the local file system and then a rake task in Privileges uses the [exlibris-aleph](https://github.com/NYULibraries/exlibris-nyu) gem to pull the relevant information out.
 
 ```
-~$ RAILS_ENV={rails_env} bundle exec rake rake privileges_guide:load_aleph
+~$ RAILS_ENV={rails_env} bundle exec rake rake privileges:load_aleph
 ```
 
 This loads up the proper `rails_env` database with the most recent permissions from Aleph.

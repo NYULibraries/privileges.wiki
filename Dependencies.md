@@ -1,4 +1,4 @@
-The application implements Solr and Sunspot for indexing and memcached with Dalli for robust caching.
+The application implements Solr with Sunspot for indexing and memcached with Dalli for robust caching.
 
 ### Solr with Sunspot
 
