@@ -10,12 +10,6 @@ In the `development` and `test` environments you can use the Solr bundled with S
 ~$ bundle exec sunspot-solr start -p 8984
 ```
 
-Or to let us manage the environment, use foreman to start it up:
-
-```
-~$ bundle exec foreman start
-```
-
 Where `-p 8984` indicates the local port on which you want to run it. You should change this port based on your local setup and to match any existing VCR cassettes on rerun.
 
 You can then reindex from your database environment into this solr environment by running the following from your command line:
